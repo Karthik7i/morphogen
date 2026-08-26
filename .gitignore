@@ -1,4 +1,5 @@
 .venv/
+setup.sh
 __pycache__/
 *.py[cod]
 data/
